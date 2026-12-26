@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morgan L'Assistant Commercial</title>
+<meta name="claude:search" content="Assistant de vente pour opticiens sur la marque de lunettes Morgan : présentation de la marque, fiches des trois modèles MORGAN 200017, 200023 et 200033, arguments de vente en 20 secondes et 1 minute, réponses aux questions clients et quiz. Version de travail en français, style éditorial de mode : ivoire, noir encre, rouge profond et rose poudré, serif élégant, pensée pour le téléphone.">
+<style>
+@font-face{font-family:PF;src:url(playfair.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:PF;src:url(playfair-italic.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:JO;src:url(jost-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:JO;src:url(jost-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:JO;src:url(jost-600.woff2) format("woff2");font-weight:600 800;font-display:swap}
+:root{--ivoire:#f7f2ea;--encre:#15110f;--rouge:#9c1230;--rose:#ecd3cf;--champ:#cbb08a;--blanc:#fff;--muted:#5d5550;--serif:PF,Didot,"Bodoni 72",Georgia,serif;--sans:JO,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivoire);color:var(--encre);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rouge);outline-offset:3px}
+header,main,footer{max-width:1040px;margin:0 auto;padding-inline:18px}
+.top{position:sticky;top:0;z-index:6;background:var(--ivoire);border-bottom:1px solid var(--encre)}
+.top div{max-width:1040px;margin:0 auto;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top a.brand{text-decoration:none;font:600 26px/1 var(--serif);letter-spacing:.14em}
+.top a.brand small{display:block;font:500 12px/1 var(--sans);letter-spacing:.04em;color:var(--rouge);margin-top:5px}
+nav{display:flex;gap:2px}
+nav a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 14px;border-bottom:2px solid transparent}
+nav a[aria-current]{border-bottom-color:var(--rouge);color:var(--rouge)}
+@media(max-width:700px){
+ nav{position:fixed;z-index:7;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--encre);padding-bottom:env(safe-area-inset-bottom)}
+ nav a{font-size:12.5px;text-align:center;padding:14px 2px;color:#fff;border-bottom:0}
+ nav a[aria-current]{background:var(--rouge);color:#fff}
+ footer{padding-bottom:96px}}
+main{padding-block:26px 8px}
+h1{font:600 clamp(40px,10vw,84px)/1 var(--serif);letter-spacing:-.01em;margin:0}
+h2{font:600 clamp(26px,5vw,36px)/1.1 var(--serif);margin:34px 0 14px}
+h3{font:600 20px/1.25 var(--serif);margin:0 0 8px}
+.lead{font:italic 400 clamp(19px,3.6vw,26px)/1.35 var(--serif);margin:14px 0 0;max-width:32ch;color:var(--rouge)}
+.hero{background:var(--encre);color:#fff;display:grid}
+.hero .txt{padding:30px 20px 24px}
+.hero .txt h1{letter-spacing:.12em;font-size:clamp(44px,12vw,92px)}
+.hero .txt h1+p{font:500 14px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:12px 0 0;color:var(--champ)}
+.hero .lead{color:#fff}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:60% 30%}
+@media(min-width:760px){.hero{grid-template-columns:1fr 1.25fr}.hero img{height:100%;aspect-ratio:auto}}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+.menu a{display:flex;flex-direction:column;justify-content:space-between;gap:22px;min-height:124px;padding:16px;text-decoration:none;font:600 clamp(19px,3.6vw,24px)/1.15 var(--serif);border:1px solid var(--encre);background:var(--blanc)}
+.menu a span{font:400 14px/1.35 var(--sans);color:var(--muted)}
+.menu a:hover,.menu a:focus-visible{background:var(--encre);color:#fff}.menu a:hover span,.menu a:focus-visible span{color:var(--champ)}
+.menu a:nth-child(1),.menu a:nth-child(2){background:var(--rouge);color:#fff;border-color:var(--rouge)}.menu a:nth-child(1) span,.menu a:nth-child(2) span{color:var(--rose)}
+.menu a:nth-child(1):hover,.menu a:nth-child(2):hover{background:var(--encre);border-color:var(--encre)}
+@media(min-width:760px){.menu{grid-template-columns:repeat(4,1fr)}}
+.tag{display:inline-block;font:600 11.5px/1 var(--sans);letter-spacing:.06em;padding:6px 9px;margin-bottom:10px;border:1px solid var(--encre);color:var(--encre)}
+.tag.arg{background:var(--rose);border-color:var(--rose)}.tag.tbc{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.card{background:var(--blanc);border:1px solid var(--encre);padding:22px 20px;margin:22px 0}
+.card p{margin:0 0 12px;max-width:66ch;overflow-wrap:anywhere}.card p:last-child{margin:0}
+.card ul{margin:0;padding-left:20px}.card li{margin-bottom:8px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin-top:20px}
+.tile{display:block;text-decoration:none;background:var(--blanc);border:1px solid var(--encre);transition:transform .15s}
+.tile:hover,.tile:focus-visible{transform:translateY(-3px)}
+.tile .wall,.stage{background:var(--c);position:relative}
+.tile .wall{padding:26px 14px}
+.tile figure,.stage figure{margin:0;padding:0}
+.tile img,.stage img{display:block;width:100%;height:auto}
+.fld{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 10px}
+.fld input{flex:1 1 260px;min-width:0;font:inherit;padding:13px 14px;border:1px solid var(--encre);background:#fff;color:var(--encre);border-radius:0}
+.fld button{font:inherit;font-weight:600;padding:13px 24px;background:var(--rouge);color:#fff;border:1px solid var(--rouge);cursor:pointer;border-radius:0}
+button.ex{font:inherit;font-weight:500;font-size:15px;text-align:left;padding:10px 14px;background:#fff;color:var(--encre);border:1px solid var(--encre);cursor:pointer;margin:0 8px 10px 0;border-radius:0}
+button.ex:hover{background:var(--rose)}
+.ans h2{font-size:18px;margin:0 0 8px}
+.tile strong{display:block;font:600 22px/1.2 var(--serif);padding:14px 16px 0;letter-spacing:.02em}
+.tile span.c{display:block;padding:2px 16px 16px;color:var(--muted);font-weight:500}
+[data-k=rose]{--c:var(--rose)}[data-k=champagne]{--c:var(--champ)}[data-k=rouge]{--c:#d9a9a6}
+.stage{padding:40px 16px 36px;margin-top:20px;border:1px solid var(--encre)}
+details{background:var(--blanc);border:1px solid var(--encre);margin:0 0 14px}
+summary{cursor:pointer;font:600 19px/1.3 var(--serif);padding:16px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--rouge)}details[open] summary::after{content:"–"}
+details[open] summary{background:var(--encre);color:#fff}details[open] summary::after{color:var(--champ)}
+details .in{padding:16px 18px}
+.chips{display:grid;gap:10px;margin-top:12px}
+button.opt{font:inherit;font-weight:500;text-align:left;padding:13px 16px;background:#fff;color:var(--encre);border:1px solid var(--encre);cursor:pointer;border-radius:0}
+button.opt:hover{background:var(--rose)}
+button.opt.ok{background:var(--encre);color:#fff}button.opt.ko{background:var(--rouge);color:#fff;border-color:var(--rouge)}
+.muted{color:var(--muted)}
+.back{display:inline-block;margin-top:6px;font-weight:600;color:var(--rouge)}
+footer{color:var(--muted);font-size:13.5px;margin-top:40px;padding-block:20px 32px;border-top:1px solid var(--encre)}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+</style>
+</head>
+<body>
+<div class="top"><div><a class="brand" href="#accueil">MORGAN<small>L'Assistant Commercial</small></a>
+<nav><a data-tab="accueil" href="#accueil">Accueil</a><a data-tab="recherche" href="#recherche">Rechercher</a><a data-tab="assistant" href="#assistant">Assistant</a><a data-tab="sources" href="#sources">Sources</a></nav></div></div>
+<main id="app"></main>
+<footer>Source : page officielle Morgan, Design Eyewear Group. <a href="#sources">Sources</a></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
